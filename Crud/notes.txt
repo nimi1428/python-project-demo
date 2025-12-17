@@ -1,0 +1,16 @@
+1. to connect vscode with github, not need to install github but have to install github tool - Xcode
+
+========= to install x-code ========
+
+1. Open your terminal and run: xcode-select --install.
+2. A popup will appear on your screen. Click Install and Agree to the terms. This installs the "Xcode Command Line Tools," which includes Git.
+3. Once finished, type git --version in the terminal to confirm it is installed. 
+
+- xcode-select --install
+- git --version
+
+========= connect with vs code =========
+
+1. Open VS Code and click the Accounts icon (bottom-left corner).
+2. Select Sign in to Sync Settings or Sign in with GitHub.
+3. Your browser will open to GitHub. Click Authorize to link your account back to VS Code. 
